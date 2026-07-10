@@ -360,6 +360,10 @@
                 <span>Продажи еще не открыты (за 60 дней)</span>
             </label>
             <label class="checkbox-group">
+                <input type="checkbox" id="ch_manguberdi">
+                <span>Предупреждение о поезде J. Manguberdi</span>
+            </label>
+            <label class="checkbox-group">
                 <input type="checkbox" id="ch_penalty" checked>
                 <span>Правила отмены и изменения (штрафы)</span>
             </label>
@@ -482,7 +486,9 @@
         if (document.getElementById('ch_penalty').checked) {
             paragraphs.push("If you cancel the ticket (s) after we bought the ticket and confirmed it to you: penalty 20 USD for each ticket before 72 hours of departure time (except weekend), if less than 100%.\nIf you want to change the direction or date of the ticket (s), after we bought the ticket and confirmed it: penalty 10 USD for each ticket before 72 hours of departure time (except weekend), If less than 100%.");
         }
-
+        if (document.getElementById('ch_manguberdi').checked) {
+            paragraphs.push("Please note that as Jaloliddin Manguberdi train service was introduced only recently, it may occasionally be removed from the timetable. Unfortunately, the railway authorities do not announce such schedule changes in advance, so we are informed only once the timetable has been updated.\nIf ticket sales have not opened by 14 days before the departure date, it usually means that this train service will not operate and ticket sales will not open at all.");
+        }
         // Проверка чекбокса: Фото VIP класса
         if (document.getElementById('ch_vip_photo').checked) {
             paragraphs.push("Attached you will find a photo of the VIP class for your reference.");
