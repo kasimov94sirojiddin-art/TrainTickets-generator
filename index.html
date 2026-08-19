@@ -482,6 +482,11 @@
             paragraphs.push("Please note that train tickets are subject to availability once they go on sale. We cannot guarantee the purchase of tickets for a specific train or class. If tickets are unavailable for your preferred train or class, we will advise you of the best available alternatives, such as a different train, class, or travel date, or another means of transportation. The official railway ticket sales for these dates are not open yet. They usually open about 60 days before the travel date.");
         }
 
+        // Проверка чекбокса: весь купе
+        if (document.getElementById('ch_penalty').checked) {
+            paragraphs.push("You can book the entire coupe by making payment for 4 persons.");
+        }
+
         // Проверка чекбокса: Штрафы и отмена
         if (document.getElementById('ch_penalty').checked) {
             paragraphs.push("If you cancel the ticket (s) after we bought the ticket and confirmed it to you: penalty 20 USD for each ticket before 72 hours of departure time (except weekend), if less than 100%.\nIf you want to change the direction or date of the ticket (s), after we bought the ticket and confirmed it: penalty 10 USD for each ticket before 72 hours of departure time (except weekend), If less than 100%.");
